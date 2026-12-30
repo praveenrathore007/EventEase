@@ -16,6 +16,7 @@ function Navbar({ theme, setTheme }) {
         <li><Link to="/">Home</Link></li>
         <li><Link to="/events">Events</Link></li>
         <li><Link to="/feedback">Feedback</Link></li>
+        <li><Link to="/all-feedback">All Feedback</Link></li>
       </ul>
 
       <div className="nav-actions">
