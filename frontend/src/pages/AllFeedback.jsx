@@ -8,7 +8,7 @@ function AllFeedback() {
   const fetchFeedback = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/feedback"
+        "https://eventease-backend-ghqs.onrender.com/api/feedback"
       );
 
       setFeedbacks(response.data.feedbacks);

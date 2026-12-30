@@ -45,7 +45,7 @@ function Feedback() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/feedback",
+        "https://eventease-backend-ghqs.onrender.com/api/feedback",
         formData
       );
 
